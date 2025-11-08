@@ -66,11 +66,11 @@ export default function ShareModal({ prompt, isOpen, onClose }: ShareModalProps)
   };
 
   const cardColor = prompt.type === "truth" 
-    ? "bg-blue-500" 
+    ? "bg-navy" 
     : "bg-primary";
     
   const badgeColor = prompt.type === "truth"
-    ? "bg-blue-600 text-white"
+    ? "bg-navy/80 text-white"
     : "bg-primary-foreground text-primary";
 
   return (

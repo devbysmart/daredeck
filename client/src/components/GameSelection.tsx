@@ -29,7 +29,7 @@ export default function GameSelection({ onSelectTruth, onSelectDare }: GameSelec
             variant="default"
             onClick={onSelectTruth}
             data-testid="button-select-truth"
-            className="w-full h-32 text-2xl font-heading font-bold rounded-3xl shadow-2xl bg-blue-500 hover:bg-blue-500 border-2 border-blue-600"
+            className="w-full h-32 text-2xl font-heading font-bold rounded-3xl shadow-2xl bg-navy hover:bg-navy border-2 border-navy/80"
           >
             TRUTH
           </Button>
